@@ -78,7 +78,7 @@ It transforms business data into meaningful visual insights to support data-driv
 
 **Tool:** Microsoft Power BI
 
-**Author:** [Your Name]
+**Author:** vaishnavi
 
 ---
 
